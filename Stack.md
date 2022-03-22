@@ -1,5 +1,5 @@
 ### Stack
-front-end <br />
+**front-end** <br />
 ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) 
 ![css](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=CSS3&logoColor=black) 
 ![react](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black) 
@@ -11,7 +11,7 @@ front-end <br />
 ![StyledComponents](https://img.shields.io/badge/StyledComponents-DB7093?style=flat-square&logo=StyledComponents&logoColor=black) 
 
 
-back-end <br />
+**back-end** <br />
 ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) 
 ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-square&logo=Node.Js&logoColor=black) 
 ![express](https://img.shields.io/badge/Express-EEEEEE?style=flat-square&logo=Express&logoColor=black) 
@@ -26,7 +26,7 @@ back-end <br />
 ![PM2](https://img.shields.io/badge/PM2-9400D3?style=flat-square&logo=PM2&logoColor=black)
 ![Nodemailer](https://img.shields.io/badge/NodeMailer-339933?style=flat-square&logo=NodeMailer&logoColor=black)
 
-dev-ops <br />
+**dev-ops** <br />
 ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900) 
 ![s3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=AmazonAWS&logoColor=black) 
 ![ec2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=AmazonAWS&logoColor=black) 
@@ -39,7 +39,7 @@ dev-ops <br />
 
 
 
-community   <br />
+**community **  <br />
 ![discord](https://img.shields.io/badge/discord-5865F2?style=flat-square&logo=Discord&logoColor=black) 
 ![git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=black) 
 ![github](https://img.shields.io/badge/Github-181717?style=flat-square&logo=Github&logoColor=white) 
@@ -49,6 +49,7 @@ community   <br />
 ![Figma](https://img.shields.io/badge/Figma-9932CC?style=flat-square&logo=Figma&logoColor=black) 
 ![dbdiagram](https://img.shields.io/badge/DB%20Diagram-1E90FF?style=flat-square&logo=DBDiagram&logoColor=black) 
 ![notion](https://img.shields.io/badge/notion-F0E68C?style=flat-square&logo=notion&logoColor=black) 
+<br />
 <br />
 ### Architecture diagram 
 ![Architecture diagram](https://media.discordapp.net/attachments/932979492937420820/949730707448664195/unknown.png?width=857&height=508)
