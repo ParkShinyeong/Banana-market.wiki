@@ -2,20 +2,20 @@
 
 - 팀
 
-  - [Worklog](https://github.com/codestates/im35project08/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/im35project08/wiki/Team)
+  - [Worklog](https://github.com/ParkShinyeong/Banana-market/wiki/Worklog)
+  - [Team Rule](https://github.com/ParkShinyeong/Banana-market/wiki/Team-Rule)
 
 - 기획
 
-  - [Requirements](https://github.com/codestates/im35project08/wiki/Requirements)
-  - [Flow Chart](https://github.com/codestates/im35project08/wiki/FlowChart)
-  - [Wireframe](https://github.com/codestates/im35project08/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/im35project08/wiki/UI-Design)
-  - [DB Schema](https://github.com/codestates/im35project08/wiki/DB-Schema)
-  - [API Documents](https://github.com/codestates/im35project08/wiki/API-Documents)
-  - [Final App View](https://github.com/codestates/im35project08/wiki/Final-App-View)
+  - [Requirements](https://github.com/ParkShinyeong/Banana-market/wiki/Requirements)
+  - [Flow Chart](https://github.com/ParkShinyeong/Banana-market/wiki/FlowChart)
+  - [Wireframe](https://github.com/ParkShinyeong/Banana-market/wiki/Wireframe)
+  - [UI Design](https://github.com/ParkShinyeong/Banana-market/wiki/UI-Design)
+  - [DB Schema](https://github.com/ParkShinyeong/Banana-market/wiki/DB-Schema)
+  - [API Documents](https://github.com/ParkShinyeong/Banana-market/wiki/API-Documents)
+  - [Final App View](https://github.com/ParkShinyeong/Banana-market/wiki/Final-App-View)
   
 
 - 기술 레퍼런스
-  - [Stack](https://github.com/codestates/im35project08/wiki/Stack)
+  - [Stack](https://github.com/ParkShinyeong/Banana-market/wiki/Stack)
 
