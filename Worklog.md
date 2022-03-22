@@ -1,5 +1,6 @@
 <details><summary>이지영</summary> 
-- Position: Fro-ntend
+
+- Position: Front-end
 
 - Stack: Socket.io, Redux, Axios, JavaScript, HTML5, CSS, React, StyledComponent, React Router, Kakao map API
 
@@ -29,6 +30,7 @@
 </details>
 
 <details><summary>이재협</summary> 
+
 - Position: Front-end
 
 - Stack: Socket.io, Redux, Axios, JavaScript, HTML5, CSS, React, StyledComponent, React Router
@@ -52,6 +54,7 @@
 </details>
 
 <details><summary>양다은</summary> 
+
 - Position:Back-end
 
 - Stack:Node Js, Express, MySQL, Sequelize, Socket.io, Axios, AWS (EC2, RDS, ELB, ACM, Route 53, Code Pipeline), GIT, Github, prettier
@@ -77,6 +80,7 @@
 </details>
 
 <details><summary>박신영</summary> 
+
 - Position:Back-end
 
 - Stack:
