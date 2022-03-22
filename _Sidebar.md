@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/im35project08/wiki)
+- [홈](https://github.com/ParkShinyeong/Banana-market/wiki)
 
 - 팀
 
